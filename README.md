@@ -11,7 +11,7 @@ A defensive, educational Streamlit dashboard for exploring synthetic incident ac
 Cybersecurity student and project developer
 [GitHub profile](https://github.com/adarshsrivastav23905)
 
-## Overview
+## Overview.   
 
 This project presents a security-operations-style view of incident and awareness data. Use the sidebar filters to explore incidents by date range, region, threat type, and minimum risk score. The dashboard updates its incident-focused metrics and visualizations to reflect the selected filters.
 
